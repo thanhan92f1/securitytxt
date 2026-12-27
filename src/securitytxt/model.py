@@ -5,7 +5,6 @@ from __future__ import annotations
 import enum
 from dataclasses import dataclass, field
 
-
 #: Registered field names (RFC 9116 section 2.5 and the IANA registry), keyed
 #: by their lower-case form.
 KNOWN_FIELDS: dict[str, str] = {
